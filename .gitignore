@@ -1,0 +1,21 @@
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# 本项目的示例文件
+05_files/sample.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
